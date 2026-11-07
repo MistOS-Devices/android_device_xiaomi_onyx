@@ -270,3 +270,6 @@ include vendor/xiaomi/onyx/BoardConfigVendor.mk
 
 # Game Turbo
 include packages/apps/NotGameTurbo/BoardConfig.mk
+
+# Inherit from proprietary files for Leica Camera
+-include vendor/xiaomi/onyx-leicacamera/BoardConfigVendor.mk
