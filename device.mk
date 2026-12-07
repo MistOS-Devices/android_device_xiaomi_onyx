@@ -533,5 +533,3 @@ $(call inherit-product-if-exists, packages/apps/NotGameTurbo/notgameturbo.mk)
 # Vendor
 $(call inherit-product, vendor/xiaomi/onyx/onyx-vendor.mk)
 
-# Basic Call Recorder
-$(call inherit-product, vendor/bcr/bcr.mk)
