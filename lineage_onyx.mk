@@ -22,6 +22,12 @@ PRODUCT_MODEL := 25053PC47G
 PRODUCT_SYSTEM_NAME := onyx_global
 PRODUCT_SYSTEM_DEVICE := onyx
 
+# MistOS Flags
+MISTOS_MAINTAINER := Hexdare
+WITH_GMS := true
+TARGET_USES_PICO_GAPPS := true
+TARGET_ENABLE_BLUR := true
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="onyx_global-user 15 AQ3A.250226.002 OS3.0.303.0.WOLMIXM release-keys" \
     BuildFingerprint=POCO/onyx_global/onyx:15/AQ3A.250226.002/OS3.0.303.0.WOLMIXM:user/release-keys \
