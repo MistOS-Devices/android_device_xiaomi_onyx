@@ -1,0 +1,48 @@
+[
+  {
+    "repository": "The-Onyx-Lab/packages_apps_LunarisDolby",
+    "target_path": "packages/apps/LunarisDolby",
+    "branch": "16.0"
+  },
+  {
+    "repository": "LineageOS/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "The-Onyx-Lab/android_vendor_xiaomi_onyx-leicacamera",
+    "target_path": "vendor/xiaomi/onyx-leicacamera",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "AxionAOSP-devices/android_packages_apps_NotGameTurbo",
+    "target_path": "packages/apps/NotGameTurbo",
+    "branch": "lineage-23.2"
+  },
+  {
+    "repository": "The-Onyx-Lab/kernel_xiaomi_sm8735",
+    "target_path": "kernel/xiaomi/sm8735",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "The-Onyx-Lab/kernel_xiaomi_sm8735-devicetrees",
+    "target_path": "kernel/xiaomi/sm8735-devicetrees",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "The-Onyx-Lab/kernel_xiaomi_sm8735-modules",
+    "target_path": "kernel/xiaomi/sm8735-modules",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "Hexdare/keys",
+    "target_path": "vendor/lineage-priv/keys",
+    "branch": "16"
+  },
+  {
+    "repository": "Hexdare/vendor_xiaomi_onyx",
+    "target_path": "vendor/xiaomi/onyx",
+    "remote": "gitlab",
+    "branch": "17.0"
+  }
+]

@@ -23,3 +23,13 @@ telephony.lteOnCdmaDevice=1
 
 # WFD
 persist.debug.wfd.enable=1
+
+# MistOS
+ro.mist.display=1280 x 2772, 120 hz
+ro.mist.battery=7550mah
+ro.mist.soc=Snapdragon® 8s Gen 4
+ro.mist.camera=50MP
+ro.mist.front=20MP
+ro.mist.platform=SM8735
+ro.mist.screen=6.83' AMOLED
+ro.mist.device.name=POCO F7
